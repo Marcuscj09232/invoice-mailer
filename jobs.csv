@@ -1,0 +1,6 @@
+job_id,client_name,client_email,service_description,amount,date,tax_rate
+INV-001,Sophia Martinez,sophia.martinez@example.com,HVAC System Tune-Up & Filter Replacement,185.00,2026-04-10,0.08
+INV-002,Derek Huang,derek.huang@example.com,Plumbing – Kitchen Faucet Install & Drain Cleaning,320.50,2026-04-14,0.08
+INV-003,Priya Nair,priya.nair@example.com,Electrical Panel Inspection & Outlet Repair,275.00,2026-04-16,0.08
+INV-004,James O'Connor,james.oconnor@example.com,Roof Inspection & Shingle Patching,450.00,2026-04-18,0.08
+INV-005,Aisha Thompson,aisha.thompson@example.com,Deep House Cleaning (5 Rooms),220.00,2026-04-21,0.08
